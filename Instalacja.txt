@@ -1,0 +1,91 @@
+EXTRA DODATKI DO WORDA – INSTALACJA, AKTUALIZACJA, ODINSTALOWANIE
+
+Autor: ExcelApps (https://www.facebook.com/msexcelapps/)
+Wsparcie rozwoju: https://www.naffy.io/ExcelApps
+
+Pobierz najnowszą wersję:
+https://github.com/slawomirborowik-apps/ExtraDodatki/releases/latest/download/ExtraDodatki.msi
+
+
+WYMAGANIA
+
+• Windows 10 lub 11, Word w wersji na komputer (Microsoft 365, 2021, 2019, 2016 lub 2013).
+  Word na Macu i Word w przeglądarce nie obsługują tego dodatku.
+• .NET Framework 4.7.2 lub nowszy i środowisko „Visual Studio 2010 Tools for Office
+  Runtime”. Na większości komputerów z Microsoft 365 oba już są. Jeśli czegoś brakuje,
+  instalator to napisze i poda adres strony Microsoftu, z której trzeba to pobrać.
+• Dodatek instaluje się tylko dla bieżącego użytkownika Windows. Nie są potrzebne
+  uprawnienia administratora.
+
+
+INSTALACJA
+
+1. Zamknij Worda.
+2. Uruchom pobrany plik ExtraDodatki.msi (albo ExtraDodatki-<wersja>.msi). Może być
+   w folderze Pobrane – nie trzeba go nigdzie przenosić.
+3. Jeśli Windows wyświetli „System Windows ochronił Twój komputer”, kliknij „Więcej
+   informacji” → „Uruchom mimo to”. To ostrzeżenie pojawia się przy programach od
+   wydawców bez kupionego certyfikatu.
+4. W instalatorze kliknij „Dalej”, potem „Zainstaluj”, a na końcu „Zakończ”.
+5. Uruchom Worda. Na wstążce jest zakładka „Extra dodatki”. Numer wersji pokazuje
+   przycisk „O Autorze”.
+
+Plik .msi możesz po instalacji usunąć – dodatek jest zainstalowany w folderze
+%LOCALAPPDATA%\Programs\ExtraDodatki.
+
+Komputer firmowy: jeśli instalacja jest zablokowana albo zakładka się nie pojawia,
+zasady firmy mogą nie pozwalać na dodatki od niezweryfikowanych wydawców – zapytaj dział IT.
+
+Masz starszą wersję zainstalowaną plikiem setup.exe? Najpierw ją odinstaluj (patrz
+ODINSTALOWANIE) – instalator .msi przypomni o tym, jeśli o tym zapomnisz.
+
+
+AKTUALIZACJA
+
+Dodatek nie łączy się z internetem i sam nie pobiera nowych wersji. Najnowsza wersja
+jest zawsze pod adresem:
+https://github.com/slawomirborowik-apps/ExtraDodatki/releases/latest/download/ExtraDodatki.msi
+Informacje o nowych wersjach publikuje autor: https://www.facebook.com/msexcelapps/
+
+Gdy dostaniesz nową wersję: zamknij Worda i uruchom nowy plik .msi (z dowolnego folderu).
+Instalator sam zastąpi starą wersję – nie trzeba jej wcześniej odinstalowywać.
+Numer wersji sprawdzisz przyciskiem „O Autorze”.
+
+
+ODINSTALOWANIE
+
+1. Zamknij Worda.
+2. Ustawienia Windows → Aplikacje → Zainstalowane aplikacje → „Extra dodatki” → Odinstaluj
+   (albo: Panel sterowania → Programy i funkcje → „Extra dodatki” → Odinstaluj).
+3. Po ponownym uruchomieniu Worda zakładki „Extra dodatki” nie ma.
+
+Wyłączenie bez odinstalowania: Word → Plik → Opcje → Dodatki → na dole „Zarządzaj:
+Dodatki COM” → Przejdź → odznacz „Extra dodatki”. Włączenie – tak samo, zaznaczając.
+
+
+GDY COŚ NIE DZIAŁA
+
+• Nie ma zakładki „Extra dodatki”:
+  Word → Plik → Opcje → Dodatki. Jeśli „Extra dodatki” jest na liście „Nieaktywne dodatki
+  aplikacji”, wybierz „Zarządzaj: Dodatki COM” → Przejdź → zaznacz „Extra dodatki”.
+  Jeśli jest na liście „Wyłączone elementy”, wybierz „Zarządzaj: Wyłączone elementy” →
+  zaznacz dodatek → „Włącz” i uruchom Worda ponownie.
+• Instalator pisze, że jest zainstalowana wcześniejsza wersja (setup.exe) – odinstaluj ją
+  (patrz ODINSTALOWANIE) i uruchom plik .msi ponownie.
+• Instalator pisze, że zainstalowana jest nowsza wersja – masz już nowszy dodatek. Aby
+  wrócić do starszej, najpierw odinstaluj obecną.
+• Instalator pisze o braku .NET Framework albo „Visual Studio 2010 Tools for Office
+  Runtime” – pobierz brakujący element ze strony podanej w komunikacie, zainstaluj go
+  i uruchom plik .msi ponownie.
+• Błędy dodatku są zapisywane w %LOCALAPPDATA%\ExtraDodatki\log.txt (bez treści
+  dokumentów). Ten plik warto dołączyć do zgłoszenia problemu.
+
+
+PRYWATNOŚĆ
+
+• Dodatek działa bez internetu i nie wysyła żadnych danych – treść dokumentów zostaje
+  na komputerze.
+• Przyciski „O Autorze” (link) i „Wspomóż nas” otwierają stronę w przeglądarce – tylko
+  po kliknięciu.
+• Pliki zapisuje tylko tam, gdzie wskażesz (eksport CSV), oraz dziennik błędów
+  w %LOCALAPPDATA%\ExtraDodatki.

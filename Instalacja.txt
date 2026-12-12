@@ -4,7 +4,7 @@ Autor: ExcelApps (https://www.facebook.com/msexcelapps/)
 Wsparcie rozwoju: https://www.naffy.io/ExcelApps
 
 Pobierz najnowszą wersję:
-https://github.com/slawomirborowik-apps/ExtraDodatki/releases/latest/download/ExtraDodatki.msi
+https://github.com/slawomirborowik-apps/ExtraDodatki_WORD/releases/latest/download/ExtraDodatki.msi
 
 
 WYMAGANIA
@@ -44,7 +44,7 @@ AKTUALIZACJA
 
 Dodatek nie łączy się z internetem i sam nie pobiera nowych wersji. Najnowsza wersja
 jest zawsze pod adresem:
-https://github.com/slawomirborowik-apps/ExtraDodatki/releases/latest/download/ExtraDodatki.msi
+https://github.com/slawomirborowik-apps/ExtraDodatki_WORD/releases/latest/download/ExtraDodatki.msi
 Informacje o nowych wersjach publikuje autor: https://www.facebook.com/msexcelapps/
 
 Gdy dostaniesz nową wersję: zamknij Worda i uruchom nowy plik .msi (z dowolnego folderu).

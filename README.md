@@ -1,16 +1,16 @@
-# ExtraDodatki - WORD
+# ExtraDodatki_WORD
 
 Darmowy dodatek do Microsoft Word od [ExcelApps](https://www.facebook.com/msexcelapps/). Po instalacji na wstążce Worda pojawia się zakładka **Extra dodatki**.
 
 ## Pobierz
 
-**[⬇ Pobierz najnowszą wersję – ExtraDodatki.msi](https://github.com/slawomirborowik-apps/ExtraDodatki/releases/latest/download/ExtraDodatki.msi)**
+**[⬇ Pobierz najnowszą wersję – ExtraDodatki.msi](https://github.com/slawomirborowik-apps/ExtraDodatki_WORD/releases/latest/download/ExtraDodatki.msi)**
 
 ```
-https://github.com/slawomirborowik-apps/ExtraDodatki/releases/latest/download/ExtraDodatki.msi
+https://github.com/slawomirborowik-apps/ExtraDodatki_WORD/releases/latest/download/ExtraDodatki.msi
 ```
 
-Link zawsze prowadzi do najnowszej wersji. Wcześniejsze wersje i listę zmian znajdziesz w zakładce [Releases](https://github.com/slawomirborowik-apps/ExtraDodatki/releases).
+Link zawsze prowadzi do najnowszej wersji. Wcześniejsze wersje i listę zmian znajdziesz w zakładce [Releases](https://github.com/slawomirborowik-apps/ExtraDodatki_WORD/releases).
 
 ## Co potrafi
 
